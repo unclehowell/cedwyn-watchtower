@@ -76,3 +76,6 @@ details.tracked a{color:var(--fg)}
 .citations .ci-check{margin-top:.65rem;border-top:1px solid var(--line);padding-top:.45rem}
 .citations .ci-check>summary{cursor:pointer;font-size:13px;color:var(--mut);padding:.3rem 0}
 .citations .ci-check p{font-size:13px;color:#cfcfcf;margin:.5rem 0}
+
+/* 29 Nov 2026: prevent the Live record checks table from clipping at 390 px. */
+details.tracked table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
