@@ -1,0 +1,47 @@
+name: Apply Watchtower quiet-disclosure batch 3.5.0 (23 Dec 2026)
+
+# One-shot apply step (Buffy agent, 23 Dec 2026). Runs when the verified batch file
+# data/quiet-disclosure-2026-12-23.json lands on main. Appends the targets to
+# public/data/targets.json, prepends the CHANGELOG entry, validates, then commits.
+# Idempotent: once targets.json is at version 3.5.0 the script exits without changes.
+# Safe to delete this workflow and scripts/apply_quiet_disclosure.py after the batch is applied.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/quiet-disclosure-2026-12-23.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apply-quiet-disclosure-3-5-0
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Apply batch and validate
+        run: python scripts/apply_quiet_disclosure.py
+      - name: Commit target feed, changelog and order
+        run: |
+          set -euo pipefail
+          git config user.name "Cedwyn editors"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/targets.json CHANGELOG.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Watchtower 3.5.0: ten verified disclosure-log and transparency targets — Buffy agent"
+          git push

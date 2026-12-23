@@ -1,0 +1,19 @@
+{
+  "batch": "quiet-disclosure-2026-12-23",
+  "release": "3.5.0",
+  "generated": "2026-12-23T22:30:00Z",
+  "found_by": "quiet-disclosure register, 23 Dec 2026",
+  "note": "Verified official disclosure-log, transparency and official-notice pages of public authorities and record custodians. Each URL returned HTTP 200 to a direct check on 23 December 2026. Heneb's home page was already a target and is not duplicated.",
+  "targets": [
+    {"u": "https://www.gov.wales/freedom-of-information-responses", "host": "www.gov.wales", "title": "Welsh Government FOI responses — public disclosure log", "terms": ["disclosure log", "FOI responses", "Welsh Government", "open government"], "ambiguous": false, "kind": "FOI disclosure log"},
+    {"u": "https://www.gov.wales/open-government-transparency", "host": "www.gov.wales", "title": "Welsh Government — open government and transparency", "terms": ["transparency", "open government", "Welsh Government"], "ambiguous": false, "kind": "open government"},
+    {"u": "https://www.valeofglamorgan.gov.uk/en/our_council/freedom_of_information/Requests-for-Information.aspx", "host": "www.valeofglamorgan.gov.uk", "title": "Vale of Glamorgan Council — requests for information (FOI and EIR)", "terms": ["FOI", "EIR", "requests for information", "Vale of Glamorgan Council"], "ambiguous": false, "kind": "FOI request route"},
+    {"u": "https://www.nationalarchives.gov.uk/freedom-of-information/requests", "host": "www.nationalarchives.gov.uk", "title": "The National Archives — freedom of information request disclosure log", "terms": ["disclosure log", "FOI requests", "The National Archives"], "ambiguous": false, "kind": "FOI disclosure log"},
+    {"u": "https://www.gov.uk/search/transparency-and-freedom-of-information-releases?organisations%5B%5D=land-registry", "host": "www.gov.uk", "title": "HM Land Registry — transparency and freedom of information releases", "terms": ["HM Land Registry", "transparency", "FOI releases"], "ambiguous": false, "kind": "FOI disclosure log"},
+    {"u": "https://naturalresources.wales/about-us/contact-us/freedom-of-information/?lang=en", "host": "naturalresources.wales", "title": "Natural Resources Wales — freedom of information requests", "terms": ["FOI", "Natural Resources Wales", "environmental information"], "ambiguous": false, "kind": "FOI request route"},
+    {"u": "https://www.thegazette.co.uk/", "host": "www.thegazette.co.uk", "title": "The Gazette — official public record (search and notices)", "terms": ["The Gazette", "official public record", "notices", "insolvency"], "ambiguous": false, "kind": "official notices"},
+    {"u": "https://senedd.wales/commission/access-to-information/disclosure-log/", "host": "senedd.wales", "title": "Senedd Commission — freedom of information disclosure log", "terms": ["disclosure log", "FOI responses", "Senedd"], "ambiguous": false, "kind": "FOI disclosure log"},
+    {"u": "https://audit.wales/openness-and-transparency/disclosure-log", "host": "audit.wales", "title": "Audit Wales — freedom of information disclosure log", "terms": ["disclosure log", "FOI responses", "Audit Wales"], "ambiguous": false, "kind": "FOI disclosure log"},
+    {"u": "https://www.gov.uk/government/collections/government-foi-statistics", "host": "www.gov.uk", "title": "Cabinet Office — Freedom of Information statistics (GOV.UK collection)", "terms": ["FOI statistics", "Cabinet Office", "transparency"], "ambiguous": false, "kind": "FOI statistics"}
+  ]
+}
