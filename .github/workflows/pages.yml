@@ -1,10 +1,13 @@
 name: github-pages
 
+# GitHub Pages fallback: https://unclehowell.github.io/cedwyn-watchtower/
+# Serves public/ (the same static app that Cloudflare Pages serves).
 on:
   push:
     branches: [main]
     paths:
       - 'public/**'
+      - 'scripts/validate_watchtower.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
