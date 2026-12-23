@@ -1,3 +1,23 @@
+## [3.5.0] - 2026-12-23
+
+### Added
+- Registered 10 verified official disclosure-log, transparency and official-notice pages of public authorities and record custodians, so that records released without a press announcement are captured by the weekly archive pass and show on the Watchtower timeline:
+  - Welsh Government FOI responses disclosure log and open government / transparency page.
+  - Vale of Glamorgan Council requests-for-information page (FOI and EIR route).
+  - The National Archives FOI request disclosure log.
+  - HM Land Registry transparency and freedom of information releases (GOV.UK search).
+  - Natural Resources Wales freedom of information requests page.
+  - Senedd Commission disclosure log.
+  - Audit Wales disclosure log.
+  - Cabinet Office freedom of information statistics collection (GOV.UK).
+  - The Gazette, the official public record (search and notices).
+- Each URL returned HTTP 200 to a direct check on 23 December 2026. Heneb's home page was already a target and was not duplicated.
+
+### Notes
+- Verification covers the URL and page identity only. A new target shows no capture until the archive worker returns a timestamp.
+- Sites behind bot protection (for example the Information Commissioner's Office, Museum Wales and Cardiff Council's FOI portal) were not added in this batch because a direct check did not return the page.
+- No change to the archive worker, its binding names, cursor records or schedule.
+
 ## [3.4.3] - 2026-11-19
 
 ### Corrected
