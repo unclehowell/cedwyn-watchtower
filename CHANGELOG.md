@@ -1,3 +1,17 @@
+## [3.6.0] - 2026-12-27
+
+### Added
+- Court of Appeal authority *Ofulue & Anor v Bossert* [2008] EWCA Civ 7 (29 January 2008; May LJ, Arden LJ and Sir Martin Nourse) to the judicial citation register for BP Properties Ltd v Buckler.
+- At paragraph 64 Arden LJ cites Markfield Investments Ltd v Evans [2001] 1 WLR 1321 and BP Properties v Buckler (1988) 55 PC&R 337 for the proposition that starting possession proceedings stops time running only while those proceedings are on foot, and states that the same principle applies where proceedings are permanently stayed.
+- Machine-readable fields in `public/data/case-citations.json` keep the judgment’s own words separate from register analysis and from the Great House Farm / Mary Williams inference, which is marked as legal analysis and is not stated in the judgment.
+- The official Find Case Law URL is added to the weekly Wayback target feed. The first capture is pending the next archive-worker cycle.
+- Agent discovery notes at `public/llms.txt` point to the citation register and this addition.
+
+### Notes
+- The register now lists twelve later judicial decisions: five in the Court of Appeal, four in the High Court, one in the Privy Council, one in the Upper Tribunal (Lands Chamber) and one in the First-tier Tribunal.
+- Query variants now include the report form “55 PC&R 337” used in *Ofulue*.
+- No change to the archive worker, its binding names, cursor records or schedule.
+
 ## [3.5.0] - 2026-12-23
 
 ### Added

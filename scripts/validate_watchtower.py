@@ -122,6 +122,23 @@ def main() -> int:
     variants = citations.get("method", {}).get("query_variants", [])
     require("55 P. & C.R." in variants,
             "Query variants must include the page-less report form '55 P. & C.R.'.")
+    require("55 PC&R 337" in variants,
+            "Query variants must include the report form '55 PC&R 337' used in Ofulue v Bossert.")
+
+    # Regression: Ofulue v Bossert [2008] EWCA Civ 7 cites Buckler at paragraph 64
+    # with Markfield Investments Ltd v Evans [2001] 1 WLR 1321.
+    ofulue = [item for item in judgments if item.get("neutral_citation") == "[2008] EWCA Civ 7"]
+    require(len(ofulue) == 1, "Ofulue v Bossert [2008] EWCA Civ 7 must be in the register.")
+    require("64" in ofulue[0].get("pinpoint", ""),
+            "Ofulue v Bossert pinpoint must give paragraph 64.")
+    require("cites" in ofulue[0].get("treatment_class", []),
+            "Ofulue v Bossert must be classified cites.")
+    require("Markfield Investments Ltd v Evans" in ofulue[0].get("detail", ""),
+            "Ofulue v Bossert detail must record the citation alongside Markfield.")
+    require("Legal analysis / inference, not stated in the judgment itself" in ofulue[0].get("great_house_farm_inference", ""),
+            "Ofulue v Bossert must mark the Great House Farm point as inference.")
+    require("[2008] EWCA Civ 7" in html and "Ofulue" in html,
+            "The page must name Ofulue v Bossert [2008] EWCA Civ 7.")
 
     page = WatchtowerHTML()
     page.feed(html)

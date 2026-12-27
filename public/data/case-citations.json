@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "generated": "2026-11-10T21:30:00Z",
+  "version": "1.2.0",
+  "generated": "2026-12-27T21:30:00Z",
   "scope": "Later public judgments that expressly cite or discuss BP Properties Ltd v Buckler [1987] EWCA Civ 2, identified through case-name, neutral-citation and reported-citation variants.",
   "primary_case": {
     "title": "BP Properties Ltd v Buckler",
@@ -136,6 +136,41 @@
       "verified_on": "2026-11-10"
     },
     {
+      "id": "ofulue-bossert-2008-ewca-civ-7",
+      "title": "Ofulue & Anor v Bossert",
+      "short_title": "Ofulue v Bossert",
+      "neutral_citation": "[2008] EWCA Civ 7",
+      "judgment_date": "2008-01-29",
+      "court": "Court of Appeal (Civil Division)",
+      "jurisdiction": "England and Wales",
+      "judges": [
+        "May LJ",
+        "Arden LJ",
+        "Sir Martin Nourse"
+      ],
+      "pinpoint": "paragraph 64",
+      "treatment_class": [
+        "cites"
+      ],
+      "treatment": "Cites BP Properties v Buckler, together with Markfield Investments Ltd v Evans, as authority that starting possession proceedings stops time running only while those proceedings are on foot.",
+      "detail": "At paragraph 64 Arden LJ states: \"It is, moreover, clear that the inception of the first set of proceedings would have stopped time running so long as those proceedings were on foot, but not thereafter: see Markfield Investments Ltd v Evans [2001] 1 WLR 1321, and BP Properties v Buckler (1988) 55 PC&R 337.\" She adds: \"In my judgment this principle must apply where proceedings are permanently stayed, as the first set of proceedings were stayed in this case, and Mr Wilson has not suggested otherwise.\"",
+      "verbatim_quotation": {
+        "pinpoint": "paragraph 64",
+        "speaker": "Arden LJ",
+        "text": "It is, moreover, clear that the inception of the first set of proceedings would have stopped time running so long as those proceedings were on foot, but not thereafter: see Markfield Investments Ltd v Evans [2001] 1 WLR 1321, and BP Properties v Buckler (1988) 55 PC&R 337. In my judgment this principle must apply where proceedings are permanently stayed, as the first set of proceedings were stayed in this case, and Mr Wilson has not suggested otherwise."
+      },
+      "cited_alongside": [
+        "Markfield Investments Ltd v Evans [2001] 1 WLR 1321"
+      ],
+      "primary_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/7",
+      "primary_text_url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/7/data.xml",
+      "authority_note": "A Court of Appeal decision in England and Wales. Buckler is cited for the limitation point that time stops only while possession proceedings are on foot.",
+      "legal_significance": "Register analysis, not a further quotation from the judgment: this is a second Court of Appeal judgment, after Markfield Investments Ltd v Evans [2001] 1 WLR 1321, treating Buckler as authority that the limitation clock stops only while a possession claim is live, and runs again once proceedings are stayed, dropped, or never enforced.",
+      "great_house_farm_inference": "Legal analysis / inference, not stated in the judgment itself: this authority bears on the Great House Farm / Mary Williams 1953–1988 sequence, especially the unenforced 1955 possession order, supporting the argument that the Williams/Buckler occupation became adverse again each time proceedings lapsed, leaving BP's case resting on the 1974–75 unilateral-licence letters.",
+      "watchtower_status": "Added to public/data/targets.json in this change; initial Wayback capture pending.",
+      "verified_on": "2026-12-27"
+    },
+    {
       "id": "totton-eling-caunter-2008-ewhc-3630",
       "title": "Totton and Eling Town Council v Caunter & Anor",
       "neutral_citation": "[2008] EWHC 3630 (Ch)",
@@ -253,12 +288,15 @@
       "[1987] 2 EGLR 168",
       "55 P. & C.R.",
       "55 P & CR 337",
-      "[1987] EGLR 168"
+      "[1987] EGLR 168",
+      "55 PC&R 337",
+      "(1988) 55 PC&R 337"
     ],
     "notes": "Do not count search snippets, duplicate mirrors or property-name matches as judicial citations unless the underlying judgment or publication has been checked. State each decision's jurisdiction and authority separately. The Watchtower static page and Wayback worker re-archive known URLs but do not automatically search all newly issued judgments; discovery of new cases requires a fresh search.",
     "exclusion_rule": "A candidate may be excluded only after its full official text (for example the Find Case Law data.xml) has been searched for every query variant, including volume-less, page-less and spacing forms of the reported citations; the checked text URL and variants are recorded with the exclusion.",
     "sources_checked": [
-      "Find Case Law full-text search (caselaw.nationalarchives.gov.uk), 10 Nov 2026: 11 judgments matched the case name and report citation; each was read in its numbered paragraphs."
+      "Find Case Law full-text search (caselaw.nationalarchives.gov.uk), 10 Nov 2026: 11 judgments matched the case name and report citation; each was read in its numbered paragraphs.",
+      "Find Case Law official text for Ofulue & Anor v Bossert [2008] EWCA Civ 7, 27 Dec 2026: paragraph 64 cites BP Properties v Buckler (1988) 55 PC&R 337 with Markfield Investments Ltd v Evans [2001] 1 WLR 1321."
     ]
   },
   "corrections": [

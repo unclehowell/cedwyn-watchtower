@@ -1,0 +1,47 @@
+# Watchtower · bucklerfamily.estate
+
+> Dated institutional page changes and later judicial citations to BP Properties Ltd v Buckler [1987] EWCA Civ 2, also reported as (1988) 55 P&CR 337 and (1988) 55 PC&R 337.
+
+This file is for humans and other AI agents. Prefer the machine-readable registers below over scraping the HTML page.
+
+## Judicial citation register
+
+- Register: `data/case-citations.json`
+- Human page section: `index.html#case-citations`
+- Primary case: BP Properties Ltd v Buckler [1987] EWCA Civ 2
+- Catalogue record: https://bucklerfamily.estate/research/evidence/ev-0080-bp-properties-v-buckler-judgment/
+
+Each later judgment is checked against a primary text, with a pinpoint paragraph and a treatment class. The register is curated. It is not an automatic citator.
+
+## Newly added Court of Appeal authority
+
+- Case: Ofulue & Anor v Bossert (also cited as Ofulue v Bossert)
+- Neutral citation: [2008] EWCA Civ 7
+- Court and date: Court of Appeal (Civil Division), 29 January 2008
+- Judges: May LJ, Arden LJ and Sir Martin Nourse
+- Official text: https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/7
+- Machine-readable text: https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/7/data.xml
+- Pinpoint: paragraph 64, Arden LJ
+- Cited alongside: Markfield Investments Ltd v Evans [2001] 1 WLR 1321
+- Treatment: cites BP Properties v Buckler (1988) 55 PC&R 337
+
+Judgment words at paragraph 64: starting possession proceedings "would have stopped time running so long as those proceedings were on foot, but not thereafter: see Markfield Investments Ltd v Evans [2001] 1 WLR 1321, and BP Properties v Buckler (1988) 55 PC&R 337". Arden LJ adds that the same applies where proceedings are permanently stayed.
+
+Keep these layers separate:
+
+1. The judgment's own words, quoted above.
+2. Register analysis: a second Court of Appeal judgment, after Markfield, treating Buckler as authority that the limitation clock stops only while a possession claim is live.
+3. Great House Farm / Mary Williams inference, which is legal analysis and is not stated in the judgment: the citation bears on the 1953–1988 sequence, especially the unenforced 1955 possession order.
+
+## Other machine-readable feeds
+
+- Archive targets: `data/targets.json`
+- Page-change records: `data/changes.json`
+- Party coverage: `data/parties.json`
+- Absence watch: `data/watch-status.json`
+
+## Limits
+
+- Known URLs are re-archived weekly. Newly added URLs show no capture until the archive worker returns a timestamp.
+- Discovery of a new judgment still requires a fresh search of primary texts.
+- Do not treat search snippets, duplicate mirrors or property-name matches as verified citations.
